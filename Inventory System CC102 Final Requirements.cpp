@@ -45,7 +45,7 @@ int main()
         cout << "=======================================\n";
         cout << "Do you want to enter another product? (Y/N): ";
         cin >> choice;
-    } while (choice = 'Y' || choice = 'y');
+    } while (choice = 'Y');
     cout << "Thank you for using the Inventory System!";
     cout << endl;
 
