@@ -64,7 +64,7 @@ int main()
                 break;
         }
 
-    } while (option = 2);
+    } while (option == 2);
 
     return 0;
 }
