@@ -5,13 +5,12 @@ using namespace std;
 int main()
 {
     string item;
-    int beginning_balance, delivery, pullout, total_balance,end_balance, sale, price, amount;
-    char choice;
+    int beginning_balance, delivery, pullout,total_balance, end_balance, sale, price, amount;
     int option;
 
     do
     {
-        cout << "=======================================\n";
+        cout << "\n=======================================\n";
         cout << "       INVENTORY SYSTEM\n";
         cout << "=======================================\n";
         cout << "What Item?                 : ";
@@ -23,15 +22,18 @@ int main()
         cout << "How Many Pull Out?         : ";
         cin >> pullout;
         total_balance = beginning_balance + delivery - pullout;
-        cout << "Total Balance              : "<< total_balance << endl;
+        cout << "Total Balance              : "
+             << total_balance << endl;
         cout << "End Balance                : ";
         cin >> end_balance;
         sale = total_balance - end_balance;
-        cout << "You have sold " << sale << " "<< item << "! Congratulations!\n";
+        cout << "You have sold " << sale << " "
+             << item << "! Congratulations!\n";
         cout << "How much is the price      : ";
         cin >> price;
         amount = sale * price;
-        cout << "The total amount is        : "<< amount << endl;
+        cout << "The total amount is        : "
+             << amount << endl;
         cout << "=======================================\n";
         cout << "1. Check Sales\n";
         cout << "2. Enter Another Product\n";
@@ -39,29 +41,30 @@ int main()
         cout << "Enter your choice: ";
         cin >> option;
         switch (option)
-{
-    case 1:
-        if (amount >= 1000)
         {
-            cout << "The sales are good! <3\n";
+            case 1:
+                if (amount >= 1000)
+                {
+                    cout << "The sales are good! <3\n";
+                }
+                else
+                {
+                    cout << "The sales are low :(\n";
+                }
+                break;
+            case 2:
+                cout << "Entering another product...\n";
+                break;
+            case 3:
+                cout << "\nThank you for using the Inventory System!";
+                break;
+                
+            default:
+                cout << "Invalid choice!";
+                break;
         }
-        else
-        {
-            cout << "The sales are low :(\n";
-        }
-        option = 3;
-        break;
-    case 2:
-        cout << "Entering another product...\n";
-        break;
-    case 3:
-        cout << "\nThank you for using the Inventory System!";
-        break;
-    default:
-        cout << "Invalid choice!";
-        option = 3;
-        break;
-}
-} while (option = 2);
-                return 0;
+
+    } while (option = 2);
+
+    return 0;
 }
