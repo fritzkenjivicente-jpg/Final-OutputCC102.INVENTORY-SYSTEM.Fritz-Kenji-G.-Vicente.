@@ -11,7 +11,7 @@ int main()
 
     do
     {
-        cout << "\n=======================================\n";
+        cout << "=======================================\n";
         cout << "       INVENTORY SYSTEM\n";
         cout << "=======================================\n";
         cout << "What Item?                 : ";
@@ -23,18 +23,15 @@ int main()
         cout << "How Many Pull Out?         : ";
         cin >> pullout;
         total_balance = beginning_balance + delivery - pullout;
-        cout << "Total Balance              : "
-             << total_balance << endl;
+        cout << "Total Balance              : "<< total_balance << endl;
         cout << "End Balance                : ";
         cin >> end_balance;
         sale = total_balance - end_balance;
-        cout << "You have sold " << sale << " "
-             << item << "! Congratulations!\n";
+        cout << "You have sold " << sale << " "<< item << "! Congratulations!\n";
         cout << "How much is the price      : ";
         cin >> price;
         amount = sale * price;
-        cout << "The total amount is        : "
-             << amount << endl;
+        cout << "The total amount is        : "<< amount << endl;
         cout << "=======================================\n";
         cout << "1. Check Sales\n";
         cout << "2. Enter Another Product\n";
