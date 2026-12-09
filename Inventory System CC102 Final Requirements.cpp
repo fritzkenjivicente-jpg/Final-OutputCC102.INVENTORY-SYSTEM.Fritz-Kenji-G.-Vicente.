@@ -5,8 +5,9 @@ using namespace std;
 int main()
 {
     string item;
-    int beginning_balance, delivery, pullout,total_balance, end_balance, sale, price, amount;
+    int beginning_balance, delivery, pullout, total_balance,end_balance, sale, price, amount;
     char choice;
+    int option;
 
     do
     {
@@ -27,27 +28,43 @@ int main()
         cout << "End Balance                : ";
         cin >> end_balance;
         sale = total_balance - end_balance;
-        cout << "You have sold " << sale << " " << item << "! Congratulations!\n";
+        cout << "You have sold " << sale << " "
+             << item << "! Congratulations!\n";
         cout << "How much is the price      : ";
         cin >> price;
         amount = sale * price;
         cout << "The total amount is        : "
              << amount << endl;
         cout << "=======================================\n";
+        cout << "1. Check Sales\n";
+        cout << "2. Enter Another Product\n";
+        cout << "3. Exit\n";
+        cout << "Enter your choice: ";
+        cin >> option;
+        switch (option)
+{
+    case 1:
         if (amount >= 1000)
         {
-            cout << "The sales are good! <3";
+            cout << "The sales are good! <3\n";
         }
         else
         {
-            cout << "The sales are low :(";
+            cout << "The sales are low :(\n";
         }
-        cout << "=======================================\n";
-        cout << "Do you want to enter another product? (Y/N): ";
-        cin >> choice;
-    } while (choice = 'Y');
-    cout << "Thank you for using the Inventory System!";
-    cout << endl;
-
-    return 0;
+        option = 3;
+        break;
+    case 2:
+        cout << "Entering another product...\n";
+        break;
+    case 3:
+        cout << "\nThank you for using the Inventory System!";
+        break;
+    default:
+        cout << "Invalid choice!";
+        option = 3;
+        break;
+}
+} while (option = 2);
+                return 0;
 }
