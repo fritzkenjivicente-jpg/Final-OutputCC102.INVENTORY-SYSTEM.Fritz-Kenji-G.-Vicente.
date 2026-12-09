@@ -56,7 +56,7 @@ int main()
                 cout << "Entering another product...\n";
                 break;
             case 3:
-                cout << "\nThank you for using the Inventory System!";
+                cout << "Thank you for using the Inventory System!\n";
                 break;
                 
             default:
